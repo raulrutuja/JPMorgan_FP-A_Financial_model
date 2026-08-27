@@ -21,4 +21,4 @@ using real public company data.
 - `jpm_forecast_model/pull_data.py` — SEC EDGAR data extraction script
 
 ## Tools used
-Excel, Python (SEC EDGAR XBRL API), PowerPoint
+Excel, Python (SEC EDGAR XBRL API), PowerPoint 
