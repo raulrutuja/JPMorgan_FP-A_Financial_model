@@ -1,4 +1,4 @@
-# JPMorgan Chase Financial Model & Variance Analysis
+# JPMorgan Chase & Co., Financial Model & Variance Analysis
 
 An end-to-end, 5-tab driver-based financial model for JPMorgan Chase (FY22–FY25), 
 built to practice FP&A-style forecasting, variance analysis, and financial modeling 
